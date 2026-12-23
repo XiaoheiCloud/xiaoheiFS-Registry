@@ -10,7 +10,7 @@ def discussion(repo,number):
     query="""query($owner:String!,$name:String!,$number:Int!,$cursor:String){
       repository(owner:$owner,name:$name){discussion(number:$number){comments(first:50,after:$cursor){
       pageInfo{hasNextPage endCursor}
-      nodes{id url body createdAt updatedAt isMinimized author{__typename login ... on User{databaseId}}
+      nodes{id url body createdAt updatedAt upvoteCount isMinimized author{__typename login ... on User{databaseId}}
         replies(first:100){nodes{author{login} body isMinimized}}}
     }}}}"""
     cursor=None
@@ -33,11 +33,18 @@ def aggregate(comments,owner,ledger):
         label=lines[0] if lines else ''
         score=re.fullmatch(r'/rate ([1-5])',label)
         ver=re.fullmatch(r'version: v?([0-9]+[.][0-9]+[.][0-9]+(?:-beta[.][0-9]+)?)',lines[1]) if len(lines)>1 else None
-        rec=dict(user=user['login'],url=c['url'],stars=0,version='',body=c['body'][:3500],time=c['updatedAt'],replies=[])
+        rec=dict(upvotes=c.get('upvoteCount',0),user=user['login'],url=c['url'],stars=0,version='',body=c['body'][:3500],time=c['updatedAt'],replies=[])
         for r in c.get('replies',{}).get('nodes',[]):
             if r.get('author') and not r.get('isMinimized'):
                 rec['replies'].append(dict(user=r['author']['login'],body=r['body'][:1200]))
-        if not score or uid==str(owner):
+        if score and uid==str(owner):
+            # Keep the entire public discussion, without letting a publisher
+            # affect their own score, including on older clients.
+            if not c.get('isMinimized'):
+                rec.update(owner_stars=int(score[1]),version=ver[1] if ver else '',body='\n'.join(lines[2 if ver else 1:])[:3500])
+                ordinary.append(rec)
+            continue
+        if not score:
             if not c.get('isMinimized') and not label.startswith('/rate'):ordinary.append(rec)
             continue
         key=[c['updatedAt'],c['id']]
