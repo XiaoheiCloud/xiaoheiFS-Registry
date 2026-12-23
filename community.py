@@ -54,7 +54,7 @@ def sync():
     last=json.loads(ledger.read_text()) if ledger.exists() else {}
     results={}
     owners=yaml.safe_load(Path('publishers.yaml').read_text())
-    for path in Path('plugins').glob('*.yaml'):
+    for path in sorted(Path('plugins').glob('*.yaml')):
         p=yaml.safe_load(path.read_text());number=p.get('discussion')
         if not number:continue
         rows=aggregate(discussion(os.environ['GITHUB_REPOSITORY'],int(number)),owners[p['publisher']]['owner_id'],last.setdefault(p['id'],{}))
