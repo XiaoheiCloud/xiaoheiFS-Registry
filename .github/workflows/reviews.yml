@@ -1,5 +1,8 @@
 name: Refresh plugin reviews
 on:
+  push:
+    branches: [main]
+    paths: [community.py, mirror.sh, .github/workflows/reviews.yml]
   schedule:
     - cron: '17 */2 * * *'
   workflow_dispatch:
@@ -20,7 +23,5 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with: {persist-credentials: false, fetch-depth: 0}
       - run: pip install -r requirements.txt
-      - run: python community.py reviews
-        env: {GH_TOKEN: '${{ github.token }}'}
-      - run: bash mirror.sh v1
+      - run: bash mirror.sh reviews
         env: {GH_TOKEN: '${{ github.token }}', CNB_TOKEN: '${{ secrets.CNB_TOKEN }}'}

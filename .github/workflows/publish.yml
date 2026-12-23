@@ -62,11 +62,7 @@ jobs:
         if: inputs.mode == 'catalog' || !inputs.mode
         env: {INDEX_SIGNING_KEY: '${{ secrets.INDEX_SIGNING_KEY }}'}
         run: python registry.py publish
-      - name: Community data only
-        if: inputs.mode == 'reviews'
-        env: {GH_TOKEN: '${{ github.token }}'}
-        run: python community.py reviews
       - name: Mirror and anonymously verify
         if: inputs.mode != 'security'
         env: {GH_TOKEN: '${{ github.token }}', CNB_TOKEN: '${{ secrets.CNB_TOKEN }}'}
-        run: bash mirror.sh v1
+        run: bash mirror.sh ${{ inputs.mode == 'reviews' && 'reviews' || 'v1' }}
