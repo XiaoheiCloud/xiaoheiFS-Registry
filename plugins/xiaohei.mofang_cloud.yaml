@@ -250,3 +250,124 @@ versions:
         port_mapping: 魔方云两种模式没有统一的此项接口
         refund: 主控不处理财务退款
         snapshot: 魔方云两种模式没有统一的此项接口
+- tag: mofang_cloud-v0.1.2
+  published: '2026-12-24'
+  commit: a15490562b38e7d87c4bec0f6051aea7b9320640
+  platforms:
+    freebsd_amd64:
+      filename: mofang_cloud-v0.1.2-freebsd_amd64.zip
+      size: 5206011
+      sha256: b0c1404e6f919aaf622bc7e0f2f7f8f6d18c71309260e7ce1edadd0d1c3325c4
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/mofang_cloud-v0.1.2/mofang_cloud-v0.1.2-freebsd_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/mofang_cloud-v0.1.2/mofang_cloud-v0.1.2-freebsd_amd64.zip
+        enabled: true
+        priority: 10
+    linux_amd64:
+      filename: mofang_cloud-v0.1.2-linux_amd64.zip
+      size: 5227877
+      sha256: d37c76f50161ca8b959fe7a511268a31c7a44846ad4ec4aed532c9445ff69d03
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/mofang_cloud-v0.1.2/mofang_cloud-v0.1.2-linux_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/mofang_cloud-v0.1.2/mofang_cloud-v0.1.2-linux_amd64.zip
+        enabled: true
+        priority: 10
+    linux_arm64:
+      filename: mofang_cloud-v0.1.2-linux_arm64.zip
+      size: 4740419
+      sha256: 8a09123c2a77a83915e523c2d7ead1d49bb7a3efeafff1e2ff8bb7046acc652b
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/mofang_cloud-v0.1.2/mofang_cloud-v0.1.2-linux_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/mofang_cloud-v0.1.2/mofang_cloud-v0.1.2-linux_arm64.zip
+        enabled: true
+        priority: 10
+    windows_amd64:
+      filename: mofang_cloud-v0.1.2-windows_amd64.zip
+      size: 5378520
+      sha256: bc7e15cea86c9b306604494c88adc0b88bdff4d7c503d7d60718a210dd17732e
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/mofang_cloud-v0.1.2/mofang_cloud-v0.1.2-windows_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/mofang_cloud-v0.1.2/mofang_cloud-v0.1.2-windows_amd64.zip
+        enabled: true
+        priority: 10
+    windows_arm64:
+      filename: mofang_cloud-v0.1.2-windows_arm64.zip
+      size: 4810609
+      sha256: 20d96524028958ba8d8bba551198e01ced3dd87fdce66a9c8070923fc51d1b4c
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/mofang_cloud-v0.1.2/mofang_cloud-v0.1.2-windows_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/mofang_cloud-v0.1.2/mofang_cloud-v0.1.2-windows_arm64.zip
+        enabled: true
+        priority: 10
+  tree:
+    freebsd_amd64: 9968408c0aca9c1191ae7ca8ade5be403739ecc15e5d45f2857db0de27fcaf8c
+    linux_amd64: 6c731b6811313fa70eab2ba40efc732c79bb27db8a521f831b40c43c012dd848
+    linux_arm64: 872f610acc39a58657ac60005a65094d58dbe5472ff21389a371151dbeffcf38
+    windows_amd64: b2132b8ecd86ba63f0f0c36be7268d505e4688a157e418ecde5c95841fe8f05e
+    windows_arm64: a07269fdb7322cec3b5734f0325b4d889039917e614131a483d698ac2349b720
+  notes: 补充管理台实拍、配置示例、逐项参数和故障排查，增加版本与签名徽章。无需迁移配置。
+  version: 0.1.2
+  capabilities:
+    automation:
+      features:
+      - catalog_sync
+      - lifecycle
+      - vnc
+      - reinstall
+      - reset_password
+      - resize
+      not_supported_reasons:
+        backup: 魔方云两种模式没有统一的此项接口
+        firewall: 魔方云两种模式没有统一的此项接口
+        panel_login: 主控只提供 VNC 直连
+        port_mapping: 魔方云两种模式没有统一的此项接口
+        refund: 主控不处理财务退款
+        snapshot: 魔方云两种模式没有统一的此项接口
+  readme: "# 魔方云\n\n![魔方云 v0.1.2 · GPL-3.0 · 官方签名](./images/badges.png)\n\n对接魔方云主控，按可用区域与镜像创建、管理实例。不要使用财务用户端密钥。\n\
+    \n直接连接魔方云资源主控。DCIMS 先核对服务器分组和镜像，再建立匹配的本地套餐。若拿到的是客户账号和商品 PID，请选择魔方财务插件。\n\n## 首次配置\n\n在管理台打开「插件中心 → 插件市场」，安装\
+    \ `mofang_cloud` 后进入「已安装」。首次使用选 `default` 即可。「添加实例」用于再接一套独立配置，例如第二个服务商账号。新实例默认停用，凭据和启用状态单独管理。\n\n打开「售卖目录\
+    \ → 商品类型 → 编辑」，选择对应的自动化实例（如 `mofang_cloud/default`）。在实例配置表单中填写下图所示参数，保存并启用。先看同步预览，逐层核对地区、线路、套餐及镜像。保留手工售价时，取消勾选相关价格变更。仅在核对完成后开放销售。\n\
+    \n![魔方云配置表单示例](./images/settings.png)\n\n截图取自小黑云财务 v0.4.2-beta.11 隔离环境，使用演示数据。密钥请在本机填写，勿发到评论或工单。\n\n## 参数怎么填\n\
+    \n| 参数 | 选择或建议值 | 填写说明 |\n| --- | --- | --- |\n| `api_mode` | 必选 | 新版接口用 dcims。对方文档明确使用 /v1/areas 等老接口时选\
+    \ legacy。 |\n| `catalog_namespace` | 按来源 | 新上游分配独立编号空间，例如 1。已同步的旧目录原来是 0 就保留 0。 |\n| `base_url` | 必填 | 主控根地址，如\
+    \ https://cloud.example.com，不带 /api/v1、/v1 或登录页。 |\n| `account` | 必填 | DCIMS 用 AppID，旧版用登录账号。 |\n| `secret`\
+    \ | 必填 | 与上项配套的 AppSecret 或旧版登录密码。 |\n| `server_group_id` | DCIMS | 主控实际服务器分组编号，如 8。每个分组单独建一个实例。 |\n| `line_name`\
+    \ | DCIMS | 对应的线路展示名，例如华东计算组。 |\n| `client_id` | 旧版 | 主控上已经存在的客户编号。 |\n| `agent_account` | 旧版 | 仅代理账号开启，普通客户保持关闭。\
+    \ |\n| `ip_group` | 按需 | IP 地址池分组编号，未指定时先保留 0 并核对主控策略。 |\n| `ip_num` | 默认 1 | 申请的 IPv4 数量，先核对余量和附加费用。 |\n\
+    | `remote_port` | 默认 22 | 远程服务端口 1–65535，按实际系统修改。 |\n| `local_billing` | 默认关闭 | 只有上游不自行到期、完全由小黑计费时才开启。开启后本地延长有效期不代替上游续费。\
+    \ |\n| `timeout_sec` | 默认 15 | 单次请求等待秒数，范围 1–90。 |\n\n## 使用前核对\n\n**分配后装机报错怎么办？**\n\n按返回的主机编号核对分配记录，再解决装机问题。重复分配可能占用另一台机器。调带宽时分别核对两个方向。\n\
+    \n![魔方云已安装实例的功能与状态](./images/capabilities.png)\n\n图中是更新前安装的实例，当前发布版本见页首。插件声明的能力还受服务商权限和实际配置限制。\n\n## DCIMS\n\
+    \n```json\n{\n  \"api_mode\": \"dcims\",\n  \"base_url\": \"https://cloud.example.com\",\n  \"account\"\
+    : \"<AppID>\",\n  \"secret\": \"<AppSecret>\",\n  \"server_group_id\": 8,\n  \"line_name\": \"华东计算组\",\n\
+    \  \"catalog_namespace\": 1,\n  \"remote_port\": 22,\n  \"ip_num\": 1,\n  \"ip_group\": 0,\n  \"local_billing\"\
+    : false\n}\n```\n\n- 一个实例对应一个服务器分组。CPU、内存和磁盘由分组决定，请让本地套餐与分组一致。开通使用 `server/auto_assign` 分配机器，再按选中的镜像安装系统。若分配后装机报错，请按错误内的主机编号到主控核对，避免再次分配。\n\
+    - 带宽分入方向、出方向两次修改。部分成功会提示核对。该接口无法在线修改 CPU、内存、磁盘或 NAT 端口配额。\n- 若上游有独立到期策略，保留 `local_billing=false`，开通时传入到期时间，续费需由主控处理。仅在上游不自行到期且小黑独立计费时设为\
+    \ `true`，此时续费会检查主机存在并由小黑记录有效期。\n\n## 旧版\n\n选择 `legacy`，填普通账号、密码和上游已有的 `client_id`。代理账号开启 `agent_account`。通过\
+    \ `/v1/areas` 和 `/v1/image` 获取地区及镜像，按地区开通，内存从 GB 换算成 MB。仅展示启用镜像，重装密码由上游生成。支持 CPU、内存和带宽调整。旧接口没有统一的到期日更新端点，续费策略与上面相同。\n\
+    \n两种模式都提供开关机、重启、锁定与解锁、重装、重置密码、VNC 和销毁。仅使用测试机验证破坏性操作。每个上游实例使用独立的目录编号空间，已有目录保留 0，同步后不要调整。主机编号始终使用上游原值。\n\n\
+    ## 相关资料\n\n插件免费，采用 GPL-3.0-only 许可。第三方服务的费用以签约价格为准。 [操作指南](https://danvei233.github.io/xiaoheiFS/guide/plugins/cloud.html)\n"

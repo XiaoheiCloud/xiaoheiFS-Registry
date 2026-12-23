@@ -298,3 +298,164 @@ versions:
   capabilities:
     sms:
       send: true
+- tag: tencent_sms-v1.0.2
+  published: '2026-12-24'
+  commit: a15490562b38e7d87c4bec0f6051aea7b9320640
+  platforms:
+    freebsd_amd64:
+      filename: tencent_sms-v1.0.2-freebsd_amd64.zip
+      size: 5223094
+      sha256: f894a6c906c9cdb7227b1b7ab22c5dac4b4e45c4f1b956fceb831eb69b669813
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/tencent_sms-v1.0.2/tencent_sms-v1.0.2-freebsd_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/tencent_sms-v1.0.2/tencent_sms-v1.0.2-freebsd_amd64.zip
+        enabled: true
+        priority: 10
+    linux_amd64:
+      filename: tencent_sms-v1.0.2-linux_amd64.zip
+      size: 5245435
+      sha256: 1e33d5cefdd28b8c02f77dc2380d4ad5ae618476a962e91c54fb8ad4fd3ed3ac
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/tencent_sms-v1.0.2/tencent_sms-v1.0.2-linux_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/tencent_sms-v1.0.2/tencent_sms-v1.0.2-linux_amd64.zip
+        enabled: true
+        priority: 10
+    linux_arm64:
+      filename: tencent_sms-v1.0.2-linux_arm64.zip
+      size: 4757003
+      sha256: 9431dbb400121c1e2bcbe5f94f267cd13ce3003ce3528b51a8c6bccbe8cddb90
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/tencent_sms-v1.0.2/tencent_sms-v1.0.2-linux_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/tencent_sms-v1.0.2/tencent_sms-v1.0.2-linux_arm64.zip
+        enabled: true
+        priority: 10
+    windows_amd64:
+      filename: tencent_sms-v1.0.2-windows_amd64.zip
+      size: 5393632
+      sha256: fafdf6e96987c95460ac2848adacc7c13fbd379deb6609bbc756644dca8cac01
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/tencent_sms-v1.0.2/tencent_sms-v1.0.2-windows_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/tencent_sms-v1.0.2/tencent_sms-v1.0.2-windows_amd64.zip
+        enabled: true
+        priority: 10
+    windows_arm64:
+      filename: tencent_sms-v1.0.2-windows_arm64.zip
+      size: 4826233
+      sha256: 8cead01bcf5a0c29e2aacfd11c9e06e4a21b707b0ef21d21c19ca326430d5bec
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/tencent_sms-v1.0.2/tencent_sms-v1.0.2-windows_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/tencent_sms-v1.0.2/tencent_sms-v1.0.2-windows_arm64.zip
+        enabled: true
+        priority: 10
+  tree:
+    freebsd_amd64: 4ef9eb2f19e4bf28ce5e027892ab1c6e842ba5b444414fcde0a4a2e3814e5392
+    linux_amd64: e898771c80535985f0849c825aa0828b6636eff3368fc69a8da0921c858f0797
+    linux_arm64: 53e279019c51be3f87dcda532036b351cdbba56b69082baeaba14c644e6cc842
+    windows_amd64: c6040ef7d92672ee9f89ec63d45c95c47b53d27c435c33b4d72f81ea13051801
+    windows_arm64: 445e2973f279c7b7685d6cada8b45fe56edf47a7774b0ccce6a5d735fee8e79e
+  notes: 补充管理台实拍、配置示例、逐项参数和故障排查，增加版本与签名徽章。无需迁移配置。
+  version: 1.0.2
+  capabilities:
+    sms:
+      send: true
+  readme: '# 腾讯云短信
+
+
+    ![腾讯云短信 v1.0.2 · GPL-3.0 · 官方签名](./images/badges.png)
+
+
+    通过腾讯云应用和签名发送短信，核对模板编号和参数顺序。
+
+
+    在腾讯云短信控制台选择应用，核对应用编号、已审核签名和模板。请使用同一应用可用的模板和凭据。
+
+
+    ## 首次配置
+
+
+    在管理台打开「插件中心 → 插件市场」，安装 `tencent_sms` 后进入「已安装」。首次使用选 `default` 即可。「添加实例」用于再接一套独立配置，例如第二个服务商账号。新实例默认停用，凭据和启用状态单独管理。
+
+
+    在「已安装」中配置短信实例，保存后启用。到短信设置选择对应实例，把业务场景关联到服务商审核通过的模板。先用自己的测试号码发一条，核对签名、参数顺序和送达记录。运营商可能收取短信费。
+
+
+    ![腾讯云短信配置表单示例](./images/settings.png)
+
+
+    截图取自小黑云财务 v0.4.2-beta.11 隔离环境，使用演示数据。密钥请在本机填写，勿发到评论或工单。
+
+
+    ## 参数怎么填
+
+
+    | 参数 | 选择或建议值 | 填写说明 |
+
+    | --- | --- | --- |
+
+    | `secret_id` | 必填 | 有短信发送权限的腾讯云子账号 SecretId。 |
+
+    | `secret_key` | 必填 | 与 SecretId 配套的 SecretKey。 |
+
+    | `sdk_app_id` | 必填 | 短信应用的 SDK AppID，通常为数字字符串。不要填成云账号 ID。 |
+
+    | `sign_name` | 必填 | 完整复制已审核的签名正文，不附加额外括号。 |
+
+    | `region` | 默认 ap-guangzhou | 按接入地域填写，通常保持默认即可。 |
+
+    | `timeout_sec` | 默认 10 | 单次接口等待秒数。超时先核对发送记录。 |
+
+
+    ## 使用前核对
+
+
+    **变量顺序怎么指定？**
+
+
+    假设正文为“验证码为{1}，{2}分钟内有效”，就用数字字符串 1 对应验证码、2 对应有效分钟数。插件按数字排序。不能用 code 等命名键，也不能只传正文。
+
+
+    ![腾讯云短信已安装实例的功能与状态](./images/capabilities.png)
+
+
+    图中是更新前安装的实例，当前发布版本见页首。插件声明的能力还受服务商权限和实际配置限制。
+
+
+    ## Send 约定
+
+
+    - 按腾讯云短信 SendSms 接口发送模板短信。
+
+    - 变量参数需要按模板参数顺序传入；本插件会把 `vars` 视为有序参数（建议用 `"1".."n"` 作为 key）。
+
+
+    ## 相关资料
+
+
+    插件免费，采用 GPL-3.0-only 许可。第三方服务的费用以签约价格为准。 [操作指南](https://danvei233.github.io/xiaoheiFS/guide/plugins/identity.html)
+
+    '

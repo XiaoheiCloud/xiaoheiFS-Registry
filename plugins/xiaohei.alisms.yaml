@@ -290,3 +290,162 @@ versions:
   capabilities:
     sms:
       send: true
+- tag: alisms-v1.0.2
+  published: '2026-12-24'
+  commit: a15490562b38e7d87c4bec0f6051aea7b9320640
+  platforms:
+    freebsd_amd64:
+      filename: alisms-v1.0.2-freebsd_amd64.zip
+      size: 5837553
+      sha256: cdedaeda95480dcf3d464631b9cb40557428808acf23059d34ba16d0ad38a581
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/alisms-v1.0.2/alisms-v1.0.2-freebsd_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/alisms-v1.0.2/alisms-v1.0.2-freebsd_amd64.zip
+        enabled: true
+        priority: 10
+    linux_amd64:
+      filename: alisms-v1.0.2-linux_amd64.zip
+      size: 5864084
+      sha256: e88458da8b56f7cd5cb950672c7e822161eff6d0b0d2ea3df8da9cdc8dd9c5b1
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/alisms-v1.0.2/alisms-v1.0.2-linux_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/alisms-v1.0.2/alisms-v1.0.2-linux_amd64.zip
+        enabled: true
+        priority: 10
+    linux_arm64:
+      filename: alisms-v1.0.2-linux_arm64.zip
+      size: 5297078
+      sha256: 0896340e3bcd33aba9aa4a08fe9b212197ccf481d19734a7398278576179685c
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/alisms-v1.0.2/alisms-v1.0.2-linux_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/alisms-v1.0.2/alisms-v1.0.2-linux_arm64.zip
+        enabled: true
+        priority: 10
+    windows_amd64:
+      filename: alisms-v1.0.2-windows_amd64.zip
+      size: 6026383
+      sha256: 801a85f0016ee40c6461d5f260906a82a20a08b65beece07f1bef5777018cf4a
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/alisms-v1.0.2/alisms-v1.0.2-windows_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/alisms-v1.0.2/alisms-v1.0.2-windows_amd64.zip
+        enabled: true
+        priority: 10
+    windows_arm64:
+      filename: alisms-v1.0.2-windows_arm64.zip
+      size: 5371349
+      sha256: 9971b6e28ac025e4b49048256dbe9c7938574973ae258f8e2d3b5620e35c0cf7
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/alisms-v1.0.2/alisms-v1.0.2-windows_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/alisms-v1.0.2/alisms-v1.0.2-windows_arm64.zip
+        enabled: true
+        priority: 10
+  tree:
+    freebsd_amd64: b72cbf5b0203b446ad39912af2c655d9651ac003a5a5755732af7951765d99e0
+    linux_amd64: 77f449066001feb4bffe7f3a3e70350e580ca61867b7ed1a7f4702b9cb5f4473
+    linux_arm64: 7aa00b5faf89fd06e529b633c2855da1773433d40e279c6fbd6b6d2cfd5b9300
+    windows_amd64: a35125c4d3e78db8f25f354f2654e3663c1ebfa551ca5364f287b5b9fa2c8cb8
+    windows_arm64: f7415228f2e92b30ca2a27c04983302595461611ee440fa15e6518ce8e7b27f0
+  notes: 补充管理台实拍、配置示例、逐项参数和故障排查，增加版本与签名徽章。无需迁移配置。
+  version: 1.0.2
+  capabilities:
+    sms:
+      send: true
+  readme: '# 阿里云短信
+
+
+    ![阿里云短信 v1.0.2 · GPL-3.0 · 官方签名](./images/badges.png)
+
+
+    将验证码和业务通知发往已审核的阿里云短信模板，按实际发送计费。
+
+
+    先在阿里云短信服务申请签名和模板，等两项都审核通过后再接入。不同业务可以共用一个实例，各自绑定模板编号。
+
+
+    ## 首次配置
+
+
+    在管理台打开「插件中心 → 插件市场」，安装 `alisms` 后进入「已安装」。首次使用选 `default` 即可。「添加实例」用于再接一套独立配置，例如第二个服务商账号。新实例默认停用，凭据和启用状态单独管理。
+
+
+    在「已安装」中配置短信实例，保存后启用。到短信设置选择对应实例，把业务场景关联到服务商审核通过的模板。先用自己的测试号码发一条，核对签名、参数顺序和送达记录。运营商可能收取短信费。
+
+
+    ![阿里云短信配置表单示例](./images/settings.png)
+
+
+    截图取自小黑云财务 v0.4.2-beta.11 隔离环境，使用演示数据。密钥请在本机填写，勿发到评论或工单。
+
+
+    ## 参数怎么填
+
+
+    | 参数 | 选择或建议值 | 填写说明 |
+
+    | --- | --- | --- |
+
+    | `access_key_id` | 必填 | 有短信发送权限的 RAM 用户 AccessKey ID。 |
+
+    | `access_key_secret` | 必填 | 与上项配套的 Secret，仅在配置页输入。 |
+
+    | `sign_name` | 必填 | 原样复制已审核签名正文，如示例云服务。不要自行拼接短信括号。 |
+
+    | `region` | 默认 cn-hangzhou | 服务地域，未要求变更时沿用默认值。 |
+
+    | `endpoint` | 默认官方地址 | 通常填 dysmsapi.aliyuncs.com，不附加协议头或接口路径。 |
+
+    | `timeout_sec` | 默认 10 | 每次调用等待秒数。超时先查看云端记录，避免重复发送。 |
+
+
+    ## 使用前核对
+
+
+    **验证码变量怎么填？**
+
+
+    在业务模板中填审核通过的 SMS_ 开头模板编号。模板变量名为 code 时就传同名变量 code。此接口需要模板编号，不能只发一段正文。
+
+
+    ![阿里云短信已安装实例的功能与状态](./images/capabilities.png)
+
+
+    图中是更新前安装的实例，当前发布版本见页首。插件声明的能力还受服务商权限和实际配置限制。
+
+
+    ## Send 约定
+
+
+    本插件按阿里云短信产品能力发送“模板短信”。如果宿主传入 `content` 但未传 `template_id`，插件会返回参数错误（InvalidArgument），不会静默忽略。
+
+
+    ## 相关资料
+
+
+    插件免费，采用 GPL-3.0-only 许可。第三方服务的费用以签约价格为准。 [操作指南](https://danvei233.github.io/xiaoheiFS/guide/plugins/identity.html)
+
+    '

@@ -276,3 +276,168 @@ versions:
     payment:
       methods:
       - mock
+- tag: mockpay-v1.0.2
+  published: '2026-12-24'
+  commit: a15490562b38e7d87c4bec0f6051aea7b9320640
+  platforms:
+    freebsd_amd64:
+      filename: mockpay-v1.0.2-freebsd_amd64.zip
+      size: 5336978
+      sha256: 58f8dadc5113953decd3abea8d48e015818687f93ad994f5eae09ca86a8c8e57
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/mockpay-v1.0.2/mockpay-v1.0.2-freebsd_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/mockpay-v1.0.2/mockpay-v1.0.2-freebsd_amd64.zip
+        enabled: true
+        priority: 10
+    linux_amd64:
+      filename: mockpay-v1.0.2-linux_amd64.zip
+      size: 5371502
+      sha256: 5a1b882952cae890eb6db6269a55dbad1ff8781f0157c10c9de9520698b4ace8
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/mockpay-v1.0.2/mockpay-v1.0.2-linux_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/mockpay-v1.0.2/mockpay-v1.0.2-linux_amd64.zip
+        enabled: true
+        priority: 10
+    linux_arm64:
+      filename: mockpay-v1.0.2-linux_arm64.zip
+      size: 4870293
+      sha256: 7fa090c6699848778732931700879903b7fddf4537b0dd090ac35f05202eb726
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/mockpay-v1.0.2/mockpay-v1.0.2-linux_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/mockpay-v1.0.2/mockpay-v1.0.2-linux_arm64.zip
+        enabled: true
+        priority: 10
+    windows_amd64:
+      filename: mockpay-v1.0.2-windows_amd64.zip
+      size: 5527264
+      sha256: 58c31175524385e90076e5f91381140d781d2c45a762e015196498350cd1dbd0
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/mockpay-v1.0.2/mockpay-v1.0.2-windows_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/mockpay-v1.0.2/mockpay-v1.0.2-windows_amd64.zip
+        enabled: true
+        priority: 10
+    windows_arm64:
+      filename: mockpay-v1.0.2-windows_arm64.zip
+      size: 4944660
+      sha256: 6e985c2380f027e4cf30a85ee2f4286404ec09ed180171f56d5c94e36709d8b3
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/mockpay-v1.0.2/mockpay-v1.0.2-windows_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/mockpay-v1.0.2/mockpay-v1.0.2-windows_arm64.zip
+        enabled: true
+        priority: 10
+  tree:
+    freebsd_amd64: a7d1aedccca2941bb9b0ead4da685818f40565c29f80f74222ab9cc4f610af01
+    linux_amd64: 3b1c0caeade15cf84a370bb8f45311a7dd4680b32abf8a5ee0354ed402f0f8af
+    linux_arm64: c226dceddd9409f552bb017e44b99b437d9b57de74d4345afaf2bbe522cea9c5
+    windows_amd64: 7fac79bbd1efe2b3329c42ae2bf1fad680c9ca7140387d116b79ffe77d8b9a54
+    windows_arm64: dd7522426290023d2fcc4b341ad9370c35db6453ba1576152ebaf30705a799d5
+  notes: 补充管理台实拍、配置示例、逐项参数和故障排查，增加版本与签名徽章。无需迁移配置。
+  version: 1.0.2
+  capabilities:
+    payment:
+      methods:
+      - mock
+  readme: '# 模拟支付
+
+
+    ![模拟支付 v1.0.2 · GPL-3.0 · 官方签名](./images/badges.png)
+
+
+    仅用于隔离环境的收银台联调。模拟付款不代表真实入账，生产环境禁止启用。
+
+
+    只在隔离环境启用。测试页可以模拟付款成功，本地订单、钱包和交付流程可能真的执行。严禁连接生产用户、真实余额或真实上游资源。
+
+
+    ## 首次配置
+
+
+    在管理台打开「插件中心 → 插件市场」，安装 `mockpay` 后进入「已安装」。首次使用选 `default` 即可。「添加实例」用于再接一套独立配置，例如第二个服务商账号。新实例默认停用，凭据和启用状态单独管理。
+
+
+    在「已安装」中打开实例配置，填好下列参数后保存。先启用实例，再打开支付方式，最后检查订单支付和钱包充值各自的开关。
+
+
+    ![模拟支付配置表单示例](./images/settings.png)
+
+
+    截图取自小黑云财务 v0.4.2-beta.11 隔离环境，使用演示数据。密钥请在本机填写，勿发到评论或工单。
+
+
+    ## 参数怎么填
+
+
+    | 参数 | 选择或建议值 | 填写说明 |
+
+    | --- | --- | --- |
+
+    | `confirm_text` | 必填 | 逐字填写“我已确认我在进行测试而非生产环境”，不含引号。该确认只适用于隔离测试。 |
+
+    | `ttl_sec` | 默认 86400 | 签名有效秒数，最小 60。示例填 600 便于验证过期处理。 |
+
+
+    ## 让收银台显示支付方式
+
+
+    ![模拟支付启用后的支付方式](./images/channels.png)
+
+
+    1. 实例启用后，打开「支付方式」，只启用需要的渠道。若列表为空，先检查实例是否已加载、凭据格式是否正确，再刷新列表。
+
+    2. 在「平台配置 → 支付设置」分别核对订单支付与钱包充值。只启用插件，收银台仍可能只显示人工审核和余额。
+
+    3. 在隔离环境分别验证订单和充值，测试后立即关闭。
+
+
+    ## 使用前核对
+
+
+    **为什么找不到地址和签名密钥输入框？**
+
+
+    当前插件使用主控提供的上下文。旧说明中的 public_base_url 和 sign_key 无需填写。待确认记录保存在进程内，重启后不要沿用旧链接。
+
+
+    **怎样验收？**
+
+
+    仅用测试账户和不触发真实交付的订单，确认通过后只增加一笔流水。完成后关闭模拟渠道并停用实例。测试成功不能证明真实商户已经接通。
+
+
+    ![模拟支付已安装实例的功能与状态](./images/capabilities.png)
+
+
+    图中是更新前安装的实例，当前发布版本见页首。插件声明的能力还受服务商权限和实际配置限制。
+
+
+    ## 相关资料
+
+
+    插件免费，采用 GPL-3.0-only 许可。仅供隔离测试。 [操作指南](https://danvei233.github.io/xiaoheiFS/guide/plugins/payment.html)
+
+    '

@@ -398,3 +398,220 @@ versions:
       - alipay_precreate
       query: true
       refund: true
+- tag: alipay_open-v1.1.2
+  published: '2026-12-24'
+  commit: a15490562b38e7d87c4bec0f6051aea7b9320640
+  platforms:
+    freebsd_amd64:
+      filename: alipay_open-v1.1.2-freebsd_amd64.zip
+      size: 5547637
+      sha256: e9d687b2c45cfb643894b0cecc05696df7b5c0993a6e38e681562b454717407e
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/alipay_open-v1.1.2/alipay_open-v1.1.2-freebsd_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/alipay_open-v1.1.2/alipay_open-v1.1.2-freebsd_amd64.zip
+        enabled: true
+        priority: 10
+    linux_amd64:
+      filename: alipay_open-v1.1.2-linux_amd64.zip
+      size: 5575817
+      sha256: caa0085ba4aec2bfc3b25e8357bd114354573822d555e510de95056312fa5e5b
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/alipay_open-v1.1.2/alipay_open-v1.1.2-linux_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/alipay_open-v1.1.2/alipay_open-v1.1.2-linux_amd64.zip
+        enabled: true
+        priority: 10
+    linux_arm64:
+      filename: alipay_open-v1.1.2-linux_arm64.zip
+      size: 5063965
+      sha256: b029aa12d501116557057e919dbb5bc4f0374c62bd5284b97fd7a59f1239e397
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/alipay_open-v1.1.2/alipay_open-v1.1.2-linux_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/alipay_open-v1.1.2/alipay_open-v1.1.2-linux_arm64.zip
+        enabled: true
+        priority: 10
+    windows_amd64:
+      filename: alipay_open-v1.1.2-windows_amd64.zip
+      size: 5736959
+      sha256: 13248ff1542c4bfcd519c865193aba9d00dd3c9eb26553b117c92a9c222261b3
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/alipay_open-v1.1.2/alipay_open-v1.1.2-windows_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/alipay_open-v1.1.2/alipay_open-v1.1.2-windows_amd64.zip
+        enabled: true
+        priority: 10
+    windows_arm64:
+      filename: alipay_open-v1.1.2-windows_arm64.zip
+      size: 5143490
+      sha256: 63294a6966dc81af6d7c6f449a93dde1d7946e9b429ae473c5c68ac2df946004
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/alipay_open-v1.1.2/alipay_open-v1.1.2-windows_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/alipay_open-v1.1.2/alipay_open-v1.1.2-windows_arm64.zip
+        enabled: true
+        priority: 10
+  tree:
+    freebsd_amd64: eee3ac7a3ebe081640a9ab809e0d1b0cdef002265e4212df68556d8a068a89e5
+    linux_amd64: b0f7f0b4bdeef5150d8b32ace2fc08bb796618c5e20ae1a99099c6911ca3528d
+    linux_arm64: 358d5934765fc8a8c333658edefa80efbaa071bf72be847cffbff4458b3b33ef
+    windows_amd64: f86989da2fd0ff4e8f1457684d72e7e95a91efac89ca25ebf43d4cd2f99c33d5
+    windows_arm64: 8ccfbb517f824c331df5f642d6c39233842e6288c9ca73fa5aab2019239c9b68
+  notes: 补充管理台实拍、配置示例、逐项参数和故障排查，增加版本与签名徽章。无需迁移配置。
+  version: 1.1.2
+  capabilities:
+    payment:
+      close: true
+      methods:
+      - alipay_wap
+      - alipay_page
+      - alipay_precreate
+      query: true
+      refund: true
+  readme: '# 支付宝开放平台
+
+
+    ![支付宝开放平台 v1.1.2 · GPL-3.0 · 官方签名](./images/badges.png)
+
+
+    电脑网站、手机网站与扫码支付，支持商户回调和主动查单。请核对应用与收款方。
+
+
+    先用沙箱核对下单、异步通知和金额。电脑浏览器选电脑网站支付，手机浏览器选手机网站支付，扫码选当面付。应用必须签约对应产品。
+
+
+    ## 首次配置
+
+
+    在管理台打开「插件中心 → 插件市场」，安装 `alipay_open` 后进入「已安装」。首次使用选 `default` 即可。「添加实例」用于再接一套独立配置，例如第二个服务商账号。新实例默认停用，凭据和启用状态单独管理。
+
+
+    在「已安装」中打开实例配置，填好下列参数后保存。先启用实例，再打开支付方式，最后检查订单支付和钱包充值各自的开关。
+
+
+    ![支付宝开放平台配置表单示例](./images/settings.png)
+
+
+    截图取自小黑云财务 v0.4.2-beta.11 隔离环境，使用演示数据。密钥请在本机填写，勿发到评论或工单。
+
+
+    ## 参数怎么填
+
+
+    | 参数 | 选择或建议值 | 填写说明 |
+
+    | --- | --- | --- |
+
+    | `app_id` | 必填 | 开放平台应用详情里的 APPID。沙箱用沙箱应用编号。 |
+
+    | `app_private_key` | 必填 | 生成应用公钥时配对的应用私钥。支持 PKCS#1、PKCS#8，保留完整内容。 |
+
+    | `alipay_public_key` | 必填 | 从支付宝开放平台取得的支付宝公钥，用于验签。不要把应用公钥重复填进来。 |
+
+    | `seller_id` | 建议填 | 收款方 PID，填写后通知中的卖家编号必须匹配。 |
+
+    | `is_prod` | 默认关闭 | 关闭走沙箱。正式收款前换成生产应用的 APPID、两把密钥和 PID，再开启。 |
+
+    | `default_notify_url` | 通常留空 | 备用异步通知地址。优先让主控区分订单和充值。 |
+
+    | `default_return_url` | 通常留空 | 浏览器付款后返回的备用页面。回到成功页不能证明已经入账。 |
+
+    | `timeout_sec` | 默认 10 | 网关请求等待秒数，范围 1–60，不延长付款码寿命。 |
+
+
+    ## 让收银台显示支付方式
+
+
+    ![支付宝开放平台启用后的支付方式](./images/channels.png)
+
+
+    1. 实例启用后，打开「支付方式」，只启用需要的渠道。若列表为空，先检查实例是否已加载、凭据格式是否正确，再刷新列表。
+
+    2. 在「平台配置 → 支付设置」分别核对订单支付与钱包充值。只启用插件，收银台仍可能只显示人工审核和余额。
+
+    3. 用测试商户分别核对一笔订单和一笔充值，检查支付状态与实际流水。页面返回成功后仍要等验签通知或查单确认。
+
+
+    ## 使用前核对
+
+
+    **验签失败先看什么？**
+
+
+    核对应用、密钥和沙箱环境是否配套，再检查代理是否改写通知。不要关闭签名检查。
+
+
+    ![支付宝开放平台已安装实例的功能与状态](./images/capabilities.png)
+
+
+    图中是更新前安装的实例，当前发布版本见页首。插件声明的能力还受服务商权限和实际配置限制。
+
+
+    ## 通知与入账
+
+
+    下表的 `{provider}` 使用完整支付方式，例如 `alipay_open.alipay_wap`。
+
+
+    | 业务 | 支付宝通知路径 |
+
+    | --- | --- |
+
+    | 订单 | `POST /api/v1/payments/notify/{provider}` |
+
+    | 钱包充值 | `POST /api/v1/wallet/payments/notify/{provider}` |
+
+
+    请保留原始表单。插件按 RSA2 验签，校验应用 ID、已配置的卖家 ID、商户单号、支付宝交易号、金额和交易状态。宿主还需将订单、渠道及金额与本地支付记录核对，幂等处理后回复纯文本 `success`。浏览器返回页面只展示结果，不能单独触发入账。
+
+
+    ## 交易处理
+
+
+    - 宿主持久化的支付单号 `order_no` 原样传给 `out_trade_no`。支付宝交易流水号 `trade_no` 在通知或查单结果中取得。人民币金额使用整数分，网关请求精确转换为元。
+
+    - `extra.expires_at` 使用 Unix 秒数字符串，未指定时默认 15 分钟。网页支付返回 `pay_url` 和 `extra.pay_type=redirect`。当面付返回 `extra.pay_type=qr`，使用
+    `extra.qr_code` 的内容生成二维码。
+
+    - `QueryPayment` 通过 `alipay.trade.query` 查询。仅 `TRADE_SUCCESS` 和 `TRADE_FINISHED` 表示已支付。`WAIT_BUYER_PAY`
+    表示待支付，`TRADE_CLOSED` 表示已关闭。网页链接打开前，支付宝可能尚未建单。查无交易或请求超时时，不能推断交易已关闭。
+
+    - `ClosePayment` 使用 `alipay.trade.close` 关闭未付款交易。关单结果不明时应重新查单。
+
+    - `Refund` 使用 `alipay.trade.refund` 原路退款，退款单号 `refund_no` 作为 `out_request_no`。同笔退款重试必须复用原退款单号和金额。遇到重复请求或累计退款金额时，插件通过
+    `alipay.trade.fastpay.refund.query` 核对单笔结果。
+
+
+    ## 本地验证
+
+
+    从 `backend` 运行 `go test ./plugin-demo/pluginv1/payment_alipay_open`。测试临时生成 RSA 密钥，使用内存中的模拟网关检查签名、回调、查单、关单和退款。商户签约状态与回调公网连通性需在实际环境中验证。
+
+
+    ## 相关资料
+
+
+    插件免费，采用 GPL-3.0-only 许可。第三方服务的费用以签约价格为准。 [操作指南](https://danvei233.github.io/xiaoheiFS/guide/plugins/payment.html)
+
+    '

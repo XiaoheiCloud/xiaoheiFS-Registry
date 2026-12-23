@@ -248,3 +248,222 @@ versions:
       - qqpay
       query: true
       refund: true
+- tag: ezpay-v1.1.2
+  published: '2026-12-24'
+  commit: a15490562b38e7d87c4bec0f6051aea7b9320640
+  platforms:
+    freebsd_amd64:
+      filename: ezpay-v1.1.2-freebsd_amd64.zip
+      size: 5179420
+      sha256: 5365b07949d05333c406c371ce06eef51c051ffa4e7278c317ed6e4ab6718e13
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/ezpay-v1.1.2/ezpay-v1.1.2-freebsd_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/ezpay-v1.1.2/ezpay-v1.1.2-freebsd_amd64.zip
+        enabled: true
+        priority: 10
+    linux_amd64:
+      filename: ezpay-v1.1.2-linux_amd64.zip
+      size: 5202451
+      sha256: b52a51756fcee89e323b3c71e7c32d6b515b8ee991be1adcef5eeb61dc68a2b0
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/ezpay-v1.1.2/ezpay-v1.1.2-linux_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/ezpay-v1.1.2/ezpay-v1.1.2-linux_amd64.zip
+        enabled: true
+        priority: 10
+    linux_arm64:
+      filename: ezpay-v1.1.2-linux_arm64.zip
+      size: 4716269
+      sha256: c13ac36ea17f69d788aed37650d7dc15ec03ab80987cb756361b20768a4a2869
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/ezpay-v1.1.2/ezpay-v1.1.2-linux_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/ezpay-v1.1.2/ezpay-v1.1.2-linux_arm64.zip
+        enabled: true
+        priority: 10
+    windows_amd64:
+      filename: ezpay-v1.1.2-windows_amd64.zip
+      size: 5347123
+      sha256: 84413f0df686de3a5bf9c016d6fe25847aeb3d0f6a7b3c1ed13d128d26a2f2df
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/ezpay-v1.1.2/ezpay-v1.1.2-windows_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/ezpay-v1.1.2/ezpay-v1.1.2-windows_amd64.zip
+        enabled: true
+        priority: 10
+    windows_arm64:
+      filename: ezpay-v1.1.2-windows_arm64.zip
+      size: 4785997
+      sha256: be8f3bfbbc3dfb0d607d831d6d3adb07f219b90060ab5f67f12fe932624bec31
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/ezpay-v1.1.2/ezpay-v1.1.2-windows_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/ezpay-v1.1.2/ezpay-v1.1.2-windows_arm64.zip
+        enabled: true
+        priority: 10
+  tree:
+    freebsd_amd64: 6fcc1452e6a5444f7cddcd16c6f6d431da4dcd3e89a26ce47a43759fe38e3a68
+    linux_amd64: 426d6b048aa5b89d127427a575a177b38b6a926048ccb1e3a0087dde6a7f5d1e
+    linux_arm64: aa429e7267addd0555a485d605de3b6fa8cac1250d877f912d1cc3355e4002a2
+    windows_amd64: 43235050d954d0fd39ca54cdfd27005e8124388055618b3fae3d84c9bb54219a
+    windows_arm64: 8b72802e49db8168c027ec76e4aca9362e8ccf1ac953d8e94435831b748b63dc
+  notes: 补充管理台实拍、配置示例、逐项参数和故障排查，增加版本与签名徽章。无需迁移配置。
+  version: 1.1.2
+  capabilities:
+    payment:
+      close: false
+      methods:
+      - alipay
+      - wxpay
+      - qqpay
+      query: true
+      refund: true
+  readme: '# 易支付
+
+
+    ![易支付 v1.1.2 · GPL-3.0 · 官方签名](./images/badges.png)
+
+
+    接入支付宝、微信和 QQ 钱包，分别控制订单与充值渠道。按商户能力配置退款。
+
+
+    兼容易支付 MD5 接口。拿到网关地址、商户号和密钥后，先确认对方要求接口下单还是表单跳转。网关须已给该商户开通所选渠道。
+
+
+    ## 首次配置
+
+
+    在管理台打开「插件中心 → 插件市场」，安装 `ezpay` 后进入「已安装」。首次使用选 `default` 即可。「添加实例」用于再接一套独立配置，例如第二个服务商账号。新实例默认停用，凭据和启用状态单独管理。
+
+
+    在「已安装」中打开实例配置，填好下列参数后保存。先启用实例，再打开支付方式，最后检查订单支付和钱包充值各自的开关。
+
+
+    ![易支付配置表单示例](./images/settings.png)
+
+
+    截图取自小黑云财务 v0.4.2-beta.11 隔离环境，使用演示数据。密钥请在本机填写，勿发到评论或工单。
+
+
+    ## 参数怎么填
+
+
+    | 参数 | 选择或建议值 | 填写说明 |
+
+    | --- | --- | --- |
+
+    | `gateway_base_url` | 常用必填 | 商户确认的 HTTPS 网关，如 https://pay.example.com。指定完整提交地址后可留空。 |
+
+    | `submit_path` | 默认 mapi.php | 接口下单用 mapi.php。要求表单跳转且网关支持时改为 submit.php。 |
+
+    | `submit_url` | 可选 | 完整提交地址，填写后覆盖网关地址和提交路径。 |
+
+    | `query_api_url` | 可选 | 通常使用提交地址同目录的 api.php?act=order。只有对方另有要求才改成可信查询端点。 |
+
+    | `pid` | 必填 | 网关商户号，如 1001。不要填成支付宝或微信的商户编号。 |
+
+    | `merchant_key` | 必填 | 网关为这个商户签发的签名密钥。查询日志需要脱敏。 |
+
+    | `key` | 兼容旧版 | 旧配置中的商户密钥，新建时统一填写 merchant_key。 |
+
+    | `site_name` | 可选 | 收银台展示的站点名称，如示例云服务。 |
+
+    | `sign_type` | MD5 | 仅适用于 MD5 协议。RSA 专用网关不能只改此字段接入。 |
+
+    | `sign_key_mode` | 默认 plain | plain 在参数串后直接追加密钥。网关约定追加 &key= 时选 amp_key。 |
+
+    | `timeout_sec` | 默认 10 | 单次请求等待秒数。超时先核对渠道交易。 |
+
+    | `order_expire_minutes` | 默认 5 | 插件进程内缓存分钟数，不能据此断定渠道已经关单。 |
+
+    | `refund_enabled` | 默认关闭 | 商户已获退款权限并验证接口后再按需开启。 |
+
+
+    ## 让收银台显示支付方式
+
+
+    ![易支付启用后的支付方式](./images/channels.png)
+
+
+    1. 实例启用后，打开「支付方式」，只启用需要的渠道。若列表为空，先检查实例是否已加载、凭据格式是否正确，再刷新列表。
+
+    2. 在「平台配置 → 支付设置」分别核对订单支付与钱包充值。只启用插件，收银台仍可能只显示人工审核和余额。
+
+    3. 用测试商户分别核对一笔订单和一笔充值，检查支付状态与实际流水。页面返回成功后仍要等验签通知或查单确认。
+
+
+    ## 使用前核对
+
+
+    **支付码过期怎么办？**
+
+
+    先查原单。此接口没有主动关单能力，未确认旧单失效时不要另开新单或换渠道。
+
+
+    ![易支付已安装实例的功能与状态](./images/capabilities.png)
+
+
+    图中是更新前安装的实例，当前发布版本见页首。插件声明的能力还受服务商权限和实际配置限制。
+
+
+    ## 下单与通知
+
+
+    宿主生成并持久化每次支付的 `out_trade_no`，插件原样用于下单、回调和查询。渠道返回的 `trade_no` 单独保存。旧版本已在渠道生成带后缀的单号，迁移时需保留完整原号。缺失原号时先对账，不能按当前时间推算。
+
+
+    宿主按场景提供 `notify_url` 和 `return_url`。以微信为例，订单通知地址为 `/api/v1/payments/notify/ezpay.wxpay`，钱包通知地址为 `/api/v1/wallet/payments/notify/ezpay.wxpay`。支持
+    GET 和 POST 表单。插件核验签名、商户、支付方式、订单号、渠道单号和正数金额。仅 `TRADE_SUCCESS` 视为已付款。宿主再比对已保存的金额及订单信息，完成幂等处理后返回纯文本 `success`。浏览器返回页面不触发入账。
+
+
+    ## 查询与退款
+
+
+    - 默认在提交地址同目录请求 `GET api.php?act=order`。可用 `query_api_url` 覆盖。查询请求按网关协议含商户密钥，代理和网关日志须屏蔽查询参数。成功码为 `1`，状态 `1`
+    表示已付，`0` 表示未付。兼容 `POST /api/findorder`，要求返回唯一记录，字段必须包含匹配的商户、支付方式、商户单号、渠道单号、金额和明确的支付状态。
+
+    - 本插件使用的 MD5 接口没有关单能力。部分新版网关另有 RSA 接口 `api/pay/close`，本插件未接入。付款码过期后先查单，未确认原单失效时不得另开一单或切换渠道。必要时联系网关核对。
+
+    - 原路退款默认关闭。商户后台开启退款 API 后再设置 `refund_enabled=true`。插件向提交地址同目录的 `api.php?act=refund` 发送 POST 表单，仅明确返回 `code=0`
+    才确认成功。部分通道只接受全额退款。此接口不支持商户退款幂等号，超时、断线或响应异常时须人工核对渠道记录，避免重复退款。
+
+
+    有些网关在退款结果中还会返回商户号、原订单号、渠道交易号或退款金额。插件会核对这些字段。发现不一致时，先在网关核实资金去向，避免重复提交。
+
+
+    ## 本地验证
+
+
+    在 `backend` 目录执行 `go test -count=1 ./plugin-demo/pluginv1/payment_ezpay`。测试包括 [彩虹易支付兼容文档](https://github.com/maajiko/Epay/blob/a4d0f0421cfcbc573913c8007bde3d0c04a5713a/template/default/doc.inc.php)
+    中带尾斜杠的小程序链接 `weixin://dl/business/?ticket=xxx`，以及通过[参考实现](https://github.com/maajiko/Epay/blob/a4d0f0421cfcbc573913c8007bde3d0c04a5713a/includes/functions.php#L500-L534)生成的固定签名通知。验签使用网关传来的原始金额文本，例如
+    `19.2`。验签通过后再转成 1920 分与本地订单核对。测试数据来自虚拟商户。
+
+
+    ## 相关资料
+
+
+    插件免费，采用 GPL-3.0-only 许可。第三方服务的费用以签约价格为准。 [操作指南](https://danvei233.github.io/xiaoheiFS/guide/plugins/payment.html)
+
+    '

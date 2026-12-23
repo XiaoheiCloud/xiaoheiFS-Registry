@@ -326,3 +326,173 @@ versions:
       - backup
       - snapshot
       - firewall
+- tag: lightboat-v0.1.2
+  published: '2026-12-24'
+  commit: a15490562b38e7d87c4bec0f6051aea7b9320640
+  platforms:
+    freebsd_amd64:
+      filename: lightboat-v0.1.2-freebsd_amd64.zip
+      size: 5241308
+      sha256: 1b11def43be6ab2eee6433eac44d79a9d0243c4b3f3232850b0b73556748c625
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/lightboat-v0.1.2/lightboat-v0.1.2-freebsd_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/lightboat-v0.1.2/lightboat-v0.1.2-freebsd_amd64.zip
+        enabled: true
+        priority: 10
+    linux_amd64:
+      filename: lightboat-v0.1.2-linux_amd64.zip
+      size: 5261418
+      sha256: 1bd456701a4f87d60ba66884c8dee8ab9b17c8e1ca15568cef3cb6e5e5d5bd3d
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/lightboat-v0.1.2/lightboat-v0.1.2-linux_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/lightboat-v0.1.2/lightboat-v0.1.2-linux_amd64.zip
+        enabled: true
+        priority: 10
+    linux_arm64:
+      filename: lightboat-v0.1.2-linux_arm64.zip
+      size: 4772698
+      sha256: 130852143c1f8d514e564553e584352438fa747e63e719a14b0f189634088a4d
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/lightboat-v0.1.2/lightboat-v0.1.2-linux_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/lightboat-v0.1.2/lightboat-v0.1.2-linux_arm64.zip
+        enabled: true
+        priority: 10
+    windows_amd64:
+      filename: lightboat-v0.1.2-windows_amd64.zip
+      size: 5411170
+      sha256: 7b81bc29227c9be4f6e0be8bfbbf66d58b722b1cdf6b2106d607c4103b9261c1
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/lightboat-v0.1.2/lightboat-v0.1.2-windows_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/lightboat-v0.1.2/lightboat-v0.1.2-windows_amd64.zip
+        enabled: true
+        priority: 10
+    windows_arm64:
+      filename: lightboat-v0.1.2-windows_arm64.zip
+      size: 4842697
+      sha256: ab731c7783eaf8014d4b5606d52f2311cf86d62a9325874492a5b4d2f230858e
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/lightboat-v0.1.2/lightboat-v0.1.2-windows_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/lightboat-v0.1.2/lightboat-v0.1.2-windows_arm64.zip
+        enabled: true
+        priority: 10
+  tree:
+    freebsd_amd64: 2845bed526e8817e490ab32821f67603484573ea51c7df052ba41b793b27c3d9
+    linux_amd64: 3c33c47a6709766e1c632aa525a3cc390945cdb7e0503a9ef4f345e6dc3edf3b
+    linux_arm64: 95945aed802a0ff02f93b72b5fffb007073567aa38c50c822e23879c42e61298
+    windows_amd64: 5eaee9cb74edf6f9717a0c0953c18ad2da28d1a4a0ae400effbc3996606b16cf
+    windows_arm64: 80f8553f12bc105bd4fc809c61b8b9b86043ebfea94620cf6c68b438ec3b5145
+  notes: 补充管理台实拍、配置示例、逐项参数和故障排查，增加版本与签名徽章。无需迁移配置。
+  version: 0.1.2
+  capabilities:
+    automation:
+      features:
+      - catalog_sync
+      - lifecycle
+      - panel_login
+      - vnc
+      - reinstall
+      - reset_password
+      - resize
+      - refund
+      - port_mapping
+      - backup
+      - snapshot
+      - firewall
+  readme: '# 轻舟与OpenQZ
+
+
+    ![轻舟与OpenQZ v0.1.2 · GPL-3.0 · 官方签名](./images/badges.png)
+
+
+    同步地区、线路和镜像，提交云主机任务并查询结果。首次使用先核对上游机器编号。
+
+
+    先用「同步 → 预览」核对地区、线路和可用镜像。上游提供 area_name 时查看真实地区名，旧版只返回编号时按编号核对。保存前只勾选需要更新的内容。
+
+
+    ## 首次配置
+
+
+    在管理台打开「插件中心 → 插件市场」，安装 `lightboat` 后进入「已安装」。首次使用选 `default` 即可。「添加实例」用于再接一套独立配置，例如第二个服务商账号。新实例默认停用，凭据和启用状态单独管理。
+
+
+    打开「售卖目录 → 商品类型 → 编辑」，选择对应的自动化实例（如 `lightboat/default`）。在实例配置表单中填写下图所示参数，保存并启用。先看同步预览，逐层核对地区、线路、套餐及镜像。保留手工售价时，取消勾选相关价格变更。仅在核对完成后开放销售。
+
+
+    ![轻舟与OpenQZ配置表单示例](./images/settings.png)
+
+
+    截图取自小黑云财务 v0.4.2-beta.11 隔离环境，使用演示数据。密钥请在本机填写，勿发到评论或工单。
+
+
+    ## 参数怎么填
+
+
+    | 参数 | 选择或建议值 | 填写说明 |
+
+    | --- | --- | --- |
+
+    | `base_url` | 必填 | 填主控根地址，如 https://panel.example.com。根路径会补上 /index.php/api/cloud，有额外部署前缀时填写完整 API 基址。
+    |
+
+    | `api_key` | 必填 | 从轻舟或 OpenQZ 的接口设置复制 API Key。若限制来源 IP，放行财务主控的出口地址。 |
+
+    | `timeout_sec` | 建议 12 | 单次请求等待秒数，最大 60。收到任务编号后还要核对最终状态。 |
+
+    | `retry` | 建议 1 | 额外重试次数，范围 0–5。调试可填 0，超时要先检查上游原任务。 |
+
+    | `dry_run` | 正式关闭 | 演练模式仅用于测试，模拟写入的结果不能证明真实交付。 |
+
+
+    ## 使用前核对
+
+
+    **为什么没有零元套餐？**
+
+
+    零价模板不作为零售套餐导入。先在上游给要卖的套餐设置正月价。已有本地售价需要保留时，不要在预览中选择覆盖。
+
+
+    **怎样确认开通？**
+
+
+    查看任务记录，再核对上游主机编号、镜像、远程地址和映射端口。恢复快照前检查宿主机是否要求先关机。实例面板需要上游开放相应权限。
+
+
+    ![轻舟与OpenQZ已安装实例的功能与状态](./images/capabilities.png)
+
+
+    图中是更新前安装的实例，当前发布版本见页首。插件声明的能力还受服务商权限和实际配置限制。
+
+
+    ## 相关资料
+
+
+    插件免费，采用 GPL-3.0-only 许可。第三方服务的费用以签约价格为准。 [操作指南](https://danvei233.github.io/xiaoheiFS/guide/plugins/lightboat.html)
+
+    '

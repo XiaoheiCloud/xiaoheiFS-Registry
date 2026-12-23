@@ -306,3 +306,156 @@ versions:
   capabilities:
     sms:
       send: true
+- tag: duanxinbao-v1.0.2
+  published: '2026-12-24'
+  commit: a15490562b38e7d87c4bec0f6051aea7b9320640
+  platforms:
+    freebsd_amd64:
+      filename: duanxinbao-v1.0.2-freebsd_amd64.zip
+      size: 5144971
+      sha256: 40c92631f4f4c456abe2032a0ee7449441db3ebaebbcd4fdec68a8d45b266e6e
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/duanxinbao-v1.0.2/duanxinbao-v1.0.2-freebsd_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/duanxinbao-v1.0.2/duanxinbao-v1.0.2-freebsd_amd64.zip
+        enabled: true
+        priority: 10
+    linux_amd64:
+      filename: duanxinbao-v1.0.2-linux_amd64.zip
+      size: 5168418
+      sha256: fa7155e62fda333b90c36ae640e656a0db18379e71e8fb5c392bfaf1d6412364
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/duanxinbao-v1.0.2/duanxinbao-v1.0.2-linux_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/duanxinbao-v1.0.2/duanxinbao-v1.0.2-linux_amd64.zip
+        enabled: true
+        priority: 10
+    linux_arm64:
+      filename: duanxinbao-v1.0.2-linux_arm64.zip
+      size: 4686265
+      sha256: ed1c240437c4f3e31db396a069a1dc6486810c311a3452d055ca600fe9454fc9
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/duanxinbao-v1.0.2/duanxinbao-v1.0.2-linux_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/duanxinbao-v1.0.2/duanxinbao-v1.0.2-linux_arm64.zip
+        enabled: true
+        priority: 10
+    windows_amd64:
+      filename: duanxinbao-v1.0.2-windows_amd64.zip
+      size: 5312730
+      sha256: e6b1c72ee25cf096c15562267978965341a0e989ac0ccaae920a30819fbdc975
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/duanxinbao-v1.0.2/duanxinbao-v1.0.2-windows_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/duanxinbao-v1.0.2/duanxinbao-v1.0.2-windows_amd64.zip
+        enabled: true
+        priority: 10
+    windows_arm64:
+      filename: duanxinbao-v1.0.2-windows_arm64.zip
+      size: 4757108
+      sha256: d67d7a562a8c8e670ff93e60ff75243b1379b5ee2b71eb4fa1e29433dddd7e91
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/duanxinbao-v1.0.2/duanxinbao-v1.0.2-windows_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/duanxinbao-v1.0.2/duanxinbao-v1.0.2-windows_arm64.zip
+        enabled: true
+        priority: 10
+  tree:
+    freebsd_amd64: 2e44ecca225d581e16e59b56f36acd098a9df1218160aac42ba211f256d19b3d
+    linux_amd64: 78ec97c6a7d5c7e058b5759f9d66252c5de98fe73583ac25684442c31991b65e
+    linux_arm64: 2a865ba6fa50d6d4d38b34fd1eabf65a2c0d181bedfbbf3780f678bdbf4f9eaf
+    windows_amd64: dcbbe7fc4ee75d41e62f3d5688889420099801eb80641b9bed7e2de038e4fd8c
+    windows_arm64: 709b86e8b251a5536597ce4f68c64af6464f86cacdf6053c198ae41362b6535f
+  notes: 补充管理台实拍、配置示例、逐项参数和故障排查，增加版本与签名徽章。无需迁移配置。
+  version: 1.0.2
+  capabilities:
+    sms:
+      send: true
+  readme: '# 短信宝
+
+
+    ![短信宝 v1.0.2 · GPL-3.0 · 官方签名](./images/badges.png)
+
+
+    使用短信宝账号发送模板短信。先确认密码格式和短信内容签名。
+
+
+    使用短信宝账号直接提交已渲染好的短信正文。先在短信宝后台确认通道、签名规则和剩余条数。
+
+
+    ## 首次配置
+
+
+    在管理台打开「插件中心 → 插件市场」，安装 `duanxinbao` 后进入「已安装」。首次使用选 `default` 即可。「添加实例」用于再接一套独立配置，例如第二个服务商账号。新实例默认停用，凭据和启用状态单独管理。
+
+
+    在「已安装」中配置短信实例，保存后启用。到短信设置选择对应实例，把业务场景关联到服务商审核通过的模板。先用自己的测试号码发一条，核对签名、参数顺序和送达记录。运营商可能收取短信费。
+
+
+    ![短信宝配置表单示例](./images/settings.png)
+
+
+    截图取自小黑云财务 v0.4.2-beta.11 隔离环境，使用演示数据。密钥请在本机填写，勿发到评论或工单。
+
+
+    ## 参数怎么填
+
+
+    | 参数 | 选择或建议值 | 填写说明 |
+
+    | --- | --- | --- |
+
+    | `username` | 必填 | 短信宝平台账号，不是收件人手机号。 |
+
+    | `passwd` | 必填 | 按下面的开关填写密码或对应摘要。这两种值都要当作密钥保管。 |
+
+    | `passwd_is_md5` | 显式选择 | 填入 32 位 MD5 摘要时开启。填原始密码时关闭，由插件转换一次。切勿重复计算。 |
+
+    | `goods_id` | 可选 | 专用通道产品编号。请求带有非空模板 ID 时，插件优先把它作为通道参数 g。 |
+
+    | `endpoint` | 默认官方地址 | https://api.smsbao.com/sms。查询参数含敏感信息，不要将完整 URL 记录到日志。 |
+
+    | `timeout_sec` | 默认 10 | 每次等待秒数，超时先查看服务商记录。 |
+
+
+    ## 使用前核对
+
+
+    **收到空正文怎么办？**
+
+
+    插件要求传入最终正文 content。先检查业务模板变量是否已替换、签名是否符合通道要求。平台返回 0 表示受理，最终送达还要查短信记录。
+
+
+    ![短信宝已安装实例的功能与状态](./images/capabilities.png)
+
+
+    图中是更新前安装的实例，当前发布版本见页首。插件声明的能力还受服务商权限和实际配置限制。
+
+
+    ## 相关资料
+
+
+    插件免费，采用 GPL-3.0-only 许可。第三方服务的费用以签约价格为准。 [操作指南](https://danvei233.github.io/xiaoheiFS/guide/plugins/identity.html)
+
+    '

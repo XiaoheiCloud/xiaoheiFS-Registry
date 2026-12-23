@@ -288,3 +288,170 @@ versions:
       - reset_password
       - resize
       - refund
+- tag: openidc_default-v0.1.2
+  published: '2026-12-24'
+  commit: a15490562b38e7d87c4bec0f6051aea7b9320640
+  platforms:
+    freebsd_amd64:
+      filename: openidc_default-v0.1.2-freebsd_amd64.zip
+      size: 5229699
+      sha256: c8990f446cb49be950b43cfb1ebe52de862c356a9ae378363248de64d5d35179
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/openidc_default-v0.1.2/openidc_default-v0.1.2-freebsd_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/openidc_default-v0.1.2/openidc_default-v0.1.2-freebsd_amd64.zip
+        enabled: true
+        priority: 10
+    linux_amd64:
+      filename: openidc_default-v0.1.2-linux_amd64.zip
+      size: 5255197
+      sha256: 3f550f127f81fcb14b49076b1ffdb0112338dd70e9e1d2e9e689f949d3ae04cc
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/openidc_default-v0.1.2/openidc_default-v0.1.2-linux_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/openidc_default-v0.1.2/openidc_default-v0.1.2-linux_amd64.zip
+        enabled: true
+        priority: 10
+    linux_arm64:
+      filename: openidc_default-v0.1.2-linux_arm64.zip
+      size: 4761023
+      sha256: 2d543fae0c330516d90b101c2dfedfc724dc7655783be9a8701ae73a06dbcc6a
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/openidc_default-v0.1.2/openidc_default-v0.1.2-linux_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/openidc_default-v0.1.2/openidc_default-v0.1.2-linux_arm64.zip
+        enabled: true
+        priority: 10
+    windows_amd64:
+      filename: openidc_default-v0.1.2-windows_amd64.zip
+      size: 5403465
+      sha256: 607de615967113212b40ec876b56b663e1b7079d7c9e4be4174dd88e98712b49
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/openidc_default-v0.1.2/openidc_default-v0.1.2-windows_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/openidc_default-v0.1.2/openidc_default-v0.1.2-windows_amd64.zip
+        enabled: true
+        priority: 10
+    windows_arm64:
+      filename: openidc_default-v0.1.2-windows_arm64.zip
+      size: 4833907
+      sha256: 619f3e57c5e6f120539f1d004c4ebf2a3bef5d23eeabe79ed2072eaf3d18f0bb
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/openidc_default-v0.1.2/openidc_default-v0.1.2-windows_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/openidc_default-v0.1.2/openidc_default-v0.1.2-windows_arm64.zip
+        enabled: true
+        priority: 10
+  tree:
+    freebsd_amd64: 471daed5f1b4ca093390cea17d62e7cd3cd7ff716784272380ddbed9f1ad0534
+    linux_amd64: 51acd3b30dc2676e14214dd60c1e11a8152740085839b4fb64ab9e6f19800686
+    linux_arm64: 32773f22722314f11053e7d6417efc1d267d9d069d8d35025247eb3f2f09fc17
+    windows_amd64: 30047f85a37f5dff92748e73170cdce7afaa8970a32c492a79988758187c9a02
+    windows_arm64: a2a6e8a3e6e61b94318343a67c460bbbdc86c8df8c91e07657ab7659172d11d3
+  notes: 补充管理台实拍、配置示例、逐项参数和故障排查，增加版本与签名徽章。无需迁移配置。
+  version: 0.1.2
+  capabilities:
+    automation:
+      features:
+      - catalog_sync
+      - lifecycle
+      - port_mapping
+      - backup
+      - snapshot
+      - firewall
+      - panel_login
+      - vnc
+      - reinstall
+      - reset_password
+      - resize
+      - refund
+  readme: '# OpenIDCS
+
+
+    ![OpenIDCS v0.1.2 · GPL-3.0 · 官方签名](./images/badges.png)
+
+
+    连接 OpenIDCS 客户端，同步镜像并执行实例操作。可限制到指定宿主机。
+
+
+    在 OpenIDCS 客户端确认目标宿主机有可用镜像。首次同步先核对主机名和模板。实例对应宿主机名及虚拟机 UUID，迁移前请保留原映射。
+
+
+    ## 首次配置
+
+
+    在管理台打开「插件中心 → 插件市场」，安装 `openidc_default` 后进入「已安装」。首次使用选 `default` 即可。「添加实例」用于再接一套独立配置，例如第二个服务商账号。新实例默认停用，凭据和启用状态单独管理。
+
+
+    打开「售卖目录 → 商品类型 → 编辑」，选择对应的自动化实例（如 `openidc_default/default`）。在实例配置表单中填写下图所示参数，保存并启用。先看同步预览，逐层核对地区、线路、套餐及镜像。保留手工售价时，取消勾选相关价格变更。仅在核对完成后开放销售。
+
+
+    ![OpenIDCS配置表单示例](./images/settings.png)
+
+
+    截图取自小黑云财务 v0.4.2-beta.11 隔离环境，使用演示数据。密钥请在本机填写，勿发到评论或工单。
+
+
+    ## 参数怎么填
+
+
+    | 参数 | 选择或建议值 | 填写说明 |
+
+    | --- | --- | --- |
+
+    | `base_url` | 必填 | 填 OpenIDCS-Client 服务地址，如 https://client.example.com:1880，不带接口路径。 |
+
+    | `api_key` | 必填 | 客户端签发的令牌本身，不重复加 Bearer 前缀。 |
+
+    | `timeout_sec` | 建议 180 | 导入磁盘、扩容和启动耗时较长，应显式填写秒数，最大 600。主控也可能另有限时。 |
+
+    | `retry` | 建议 1 | 额外尝试 0–5 次。超时先到宿主机检查是否已经创建。 |
+
+    | `dry_run` | 正式关闭 | 演练用于隔离排查。上线前关闭并检查真实实例状态。 |
+
+    | `hs_name` | 扩展项 | 填写客户端记录的宿主机名以过滤镜像，留空查询全部。当前主控通用表单未提供此项。 |
+
+    | `default_nic_type` | 扩展项 | 默认 nat 分配 NAT 网卡，pub 使用公网，none 不分配。当前通用表单未提供此项，不要将其写进地址栏。 |
+
+
+    ## 使用前核对
+
+
+    **有主机却没有镜像？**
+
+
+    确认镜像实际存在于目标主机，核对令牌权限和主机名。上游不提供套餐时需要在本地维护。
+
+
+    ![OpenIDCS已安装实例的功能与状态](./images/capabilities.png)
+
+
+    图中是更新前安装的实例，当前发布版本见页首。插件声明的能力还受服务商权限和实际配置限制。
+
+
+    ## 相关资料
+
+
+    插件免费，采用 GPL-3.0-only 许可。第三方服务的费用以签约价格为准。 [操作指南](https://danvei233.github.io/xiaoheiFS/guide/plugins/overview.html)
+
+    '

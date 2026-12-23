@@ -216,3 +216,101 @@ versions:
     kyc:
       query_result: true
       start: true
+- tag: tencent_kyc-v1.0.2
+  published: '2026-12-24'
+  commit: a15490562b38e7d87c4bec0f6051aea7b9320640
+  platforms:
+    freebsd_amd64:
+      filename: tencent_kyc-v1.0.2-freebsd_amd64.zip
+      size: 5228374
+      sha256: 4c89aeb6cac0235f9d353c98c5c9290a54d58c76057bea1b40acf96f5f4801fb
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/tencent_kyc-v1.0.2/tencent_kyc-v1.0.2-freebsd_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/tencent_kyc-v1.0.2/tencent_kyc-v1.0.2-freebsd_amd64.zip
+        enabled: true
+        priority: 10
+    linux_amd64:
+      filename: tencent_kyc-v1.0.2-linux_amd64.zip
+      size: 5254458
+      sha256: 02ca9318fce7072b93efc3273a296f29e64a3f6f2a00556270f9aab9bc344c12
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/tencent_kyc-v1.0.2/tencent_kyc-v1.0.2-linux_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/tencent_kyc-v1.0.2/tencent_kyc-v1.0.2-linux_amd64.zip
+        enabled: true
+        priority: 10
+    linux_arm64:
+      filename: tencent_kyc-v1.0.2-linux_arm64.zip
+      size: 4761429
+      sha256: 7f820e27b7028810019b2cd973e083bd9410c45e5f0a966078312f6e9a5382e2
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/tencent_kyc-v1.0.2/tencent_kyc-v1.0.2-linux_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/tencent_kyc-v1.0.2/tencent_kyc-v1.0.2-linux_arm64.zip
+        enabled: true
+        priority: 10
+    windows_amd64:
+      filename: tencent_kyc-v1.0.2-windows_amd64.zip
+      size: 5398812
+      sha256: 97b0befea5a91712ab2f88eba8725b7144b3753a97c038008cf39deb7876c71f
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/tencent_kyc-v1.0.2/tencent_kyc-v1.0.2-windows_amd64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/tencent_kyc-v1.0.2/tencent_kyc-v1.0.2-windows_amd64.zip
+        enabled: true
+        priority: 10
+    windows_arm64:
+      filename: tencent_kyc-v1.0.2-windows_arm64.zip
+      size: 4829861
+      sha256: b5d219ada20faca54ac8b0637ddb994fa3ddb6955d6f0fa6872aa5ef93e5a5cc
+      key_id: 6bac9c3a5311df93
+      sources:
+      - source_id: cnb
+        url: https://cnb.cool/XiaoheiCloud/Plugins/-/releases/download/tencent_kyc-v1.0.2/tencent_kyc-v1.0.2-windows_arm64.zip
+        enabled: true
+        priority: 1
+      - source_id: github
+        url: https://github.com/XiaoheiCloud/xiaoheiFS-Plugins/releases/download/tencent_kyc-v1.0.2/tencent_kyc-v1.0.2-windows_arm64.zip
+        enabled: true
+        priority: 10
+  tree:
+    freebsd_amd64: ddb97f9251d9532d36808aba4f664cb86503f12bb01b8b61f938568c88037bc0
+    linux_amd64: 13739271ebd5529bdf4e8dac3d86c0e89c0b19ad70d78d1e0aa975467c0dc209
+    linux_arm64: cb253c265110a93d40dbbfa30e881f9557afc191ef645f968b49a8f46851a4bd
+    windows_amd64: 7c3691327d26987e395b8fea9487c8c72b4ce66901499151d1d454ac9c8f665d
+    windows_arm64: 56f3ac4fa255954654098e28e9f6a6b6a88b4806f63cd5a52c28e46a8174fe5e
+  notes: 补充管理台实拍、配置示例、逐项参数和故障排查，增加版本与签名徽章。无需迁移配置。
+  version: 1.0.2
+  capabilities:
+    kyc:
+      query_result: true
+      start: true
+  readme: "# 腾讯云人脸核身\n\n![腾讯云人脸核身 v1.0.2 · GPL-3.0 · 官方签名](./images/badges.png)\n\n通过腾讯云 FaceID 创建核身流程，查询用户完成状态。需开通核身服务。\n\
+    \n在腾讯云人脸核身控制台创建核身规则，记录规则编号。确保应用已配置好回跳域名和服务授权。\n\n## 首次配置\n\n在管理台打开「插件中心 → 插件市场」，安装 `tencent_kyc` 后进入「已安装」。首次使用选\
+    \ `default` 即可。「添加实例」用于再接一套独立配置，例如第二个服务商账号。新实例默认停用，凭据和启用状态单独管理。\n\n在「已安装」中保存凭据并启用实例，再到「实名供应商」和「实名认证配置」核对使用的供应商与认证场景。先征得测试人的同意，完成一次认证后在认证记录中核对最终结果。请勿公开证件、人脸或认证链接。\n\
+    \n![腾讯云人脸核身配置表单示例](./images/settings.png)\n\n截图取自小黑云财务 v0.4.2-beta.11 隔离环境，使用演示数据。密钥请在本机填写，勿发到评论或工单。\n\n\
+    ## 参数怎么填\n\n| 参数 | 选择或建议值 | 填写说明 |\n| --- | --- | --- |\n| `secret_id` | 必填 | 有 FaceID 发起和查询权限的腾讯云子账号 SecretId。\
+    \ |\n| `secret_key` | 必填 | 和上项配套的 SecretKey，不能填成应用密钥。 |\n| `rule_id` | 必填 | 核身控制台的 RuleId。按实际字符串复制，保留可能的前导零。\
+    \ |\n| `region` | 默认 ap-guangzhou | 按服务支持的地域填写。服务未明确指定时保留默认值。 |\n| `timeout_sec` | 默认 10 | 发起或查询的单次请求等待秒数。\
+    \ |\n\n## 使用前核对\n\n**跳转回来仍显示处理中？**\n\n发起 DetectAuth 后会得到 BizToken 和认证链接。用本次 BizToken 查询 GetDetectInfo，检查规则与回跳配置。打开页面本身不能作为通过依据。\n\
+    \n![腾讯云人脸核身已安装实例的功能与状态](./images/capabilities.png)\n\n图中是更新前安装的实例，当前发布版本见页首。插件声明的能力还受服务商权限和实际配置限制。\n\n##\
+    \ Start / QueryResult 约定\n\n- `Start` 需要 `params.name` 与 `params.id_number`，可选：\n  - `redirect_url`：完成后跳转\
+    \ URL\n  - `extra`：回传透传字段\n  - `image_base64`：可选（具体能力取决于 RuleId 配置）\n- `Start` 返回 token 为 `BizToken`，并返回\
+    \ `url`（H5 认证地址）。\n\n## 相关资料\n\n插件免费，采用 GPL-3.0-only 许可。第三方服务的费用以签约价格为准。 [操作指南](https://danvei233.github.io/xiaoheiFS/guide/plugins/identity.html)\n"
