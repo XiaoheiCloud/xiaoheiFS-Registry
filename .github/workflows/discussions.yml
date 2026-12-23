@@ -1,0 +1,24 @@
+name: Link official plugin discussions
+on:
+  push:
+    branches: [main]
+    paths: [discussions.py, .github/workflows/discussions.yml]
+  workflow_dispatch:
+permissions: {contents: write, discussions: write}
+concurrency: official-plugin-threads
+jobs:
+  link:
+    if: github.repository == 'XiaoheiCloud/xiaoheiFS-Registry' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - run: pip install PyYAML
+      - run: python discussions.py
+        env: {GH_TOKEN: '${{ github.token }}'}
+      - run: |
+          git add plugins
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Link official plugin entries to their GitHub Discussions'
+          git push origin HEAD:main
