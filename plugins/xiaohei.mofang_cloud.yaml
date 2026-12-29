@@ -1171,6 +1171,7 @@ versions:
         panel_login: 主控只提供 VNC 直连
         refund: 主控不处理财务退款
         snapshot: 魔方云两种模式没有统一的此项接口
+      # Requires the host protocol selector (public v1.0.2-beta.4+) and Legacy NAT.
       port_mapping_protocols:
       - tcp
       - udp
